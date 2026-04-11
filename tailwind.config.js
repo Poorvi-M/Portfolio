@@ -14,9 +14,9 @@ export default {
       colors: {
         cream: '#FFFFFF',
         ink: '#FFFFFF',
-        accent: '#A78BFA',
+        accent: '#B794F6',
         muted: '#FFFFFF',
-        surface: '#2d1b4e',
+        surface: '#2a1a4a',
       },
       letterSpacing: {
         widest2: '0.3em',

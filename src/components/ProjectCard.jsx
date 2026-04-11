@@ -27,7 +27,10 @@ export default function ProjectCard({ project, index }) {
   return (
     <div
       ref={cardRef}
-      className="group border-t border-cream/10 py-10 grid grid-cols-12 gap-6 hover:bg-surface/30 transition-colors duration-500 px-2 -mx-2"
+      className="group border-t border-accent/30 py-10 grid grid-cols-12 gap-6 hover:bg-accent/5 transition-all duration-500 px-2 -mx-2 rounded"
+      style={{
+        boxShadow: '0 0 20px rgba(183, 148, 246, 0.1)',
+      }}
     >
       {/* Index */}
       <div className="col-span-1 hidden md:flex items-start pt-1">
@@ -55,7 +58,10 @@ export default function ProjectCard({ project, index }) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="counter-label border border-cream/15 px-3 py-1 text-cream/60"
+              className="counter-label border border-accent/30 px-3 py-1 text-cream/70 rounded"
+              style={{
+                boxShadow: '0 0 8px rgba(183, 148, 246, 0.1)',
+              }}
             >
               {tag}
             </span>

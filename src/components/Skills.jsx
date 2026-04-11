@@ -44,18 +44,21 @@ export default function Skills() {
             <div
               key={group.category}
               data-card
-              className="border border-cream/10 p-8 hover:border-accent/60 transition-colors duration-500 group"
+              className="border border-accent/40 p-8 hover:border-accent/80 transition-all duration-500 group rounded-lg"
+              style={{
+                boxShadow: '0 0 15px rgba(183, 148, 246, 0.15)',
+              }}
             >
-              <h3 className="counter-label text-accent mb-6 group-hover:text-cream transition-colors duration-300">
+              <h3 className="counter-label text-accent mb-6 group-hover:text-accent transition-colors duration-300">
                 {group.category}
               </h3>
               <ul className="space-y-3">
                 {group.items.map((item) => (
                   <li
                     key={item}
-                    className="font-body font-light text-cream/70 text-sm flex items-center gap-2"
+                    className="font-body font-light text-cream/80 text-sm flex items-center gap-2"
                   >
-                    <span className="w-1 h-1 bg-accent/60 rounded-full flex-shrink-0" />
+                    <span className="w-1 h-1 bg-accent/70 rounded-full flex-shrink-0" />
                     {item}
                   </li>
                 ))}

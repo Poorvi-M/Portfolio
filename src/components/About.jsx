@@ -31,7 +31,7 @@ export default function About() {
   }, [])
 
   return (
-    <section id="about" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-32 bg-surface/20">
+    <section id="about" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-32">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
 
         {/* Left: Text */}
@@ -83,15 +83,17 @@ export default function About() {
 
         {/* Right: Decorative element */}
         <div className="relative hidden md:block" data-reveal>
-          <div className="aspect-[4/5] border border-accent/30 relative overflow-hidden bg-surface/50">
+          <div className="aspect-[4/5] border border-accent/50 relative overflow-hidden rounded-lg bg-accent/5 backdrop-blur-sm" style={{
+            boxShadow: '0 0 30px rgba(183, 148, 246, 0.3), inset 0 0 30px rgba(183, 148, 246, 0.1)',
+          }}>
             {/* Sleek geometric design */}
-            <div className="absolute inset-0 bg-gradient-to-br from-accent/10 to-transparent" />
-            <div className="absolute top-0 right-0 w-32 h-32 border border-accent/20 rounded-full -translate-y-1/2 translate-x-1/2" />
-            <div className="absolute bottom-0 left-0 w-24 h-24 border border-accent/20 -translate-y-1/2 -translate-x-1/2" />
+            <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent" />
+            <div className="absolute top-0 right-0 w-32 h-32 border border-accent/30 rounded-full -translate-y-1/2 translate-x-1/2" />
+            <div className="absolute bottom-0 left-0 w-24 h-24 border border-accent/30 -translate-y-1/2 -translate-x-1/2" />
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="text-center space-y-4">
                 <div className="text-accent text-4xl font-display font-light">↗</div>
-                <p className="text-cream/60 text-sm font-body">Focused on</p>
+                <p className="text-cream/70 text-sm font-body">Focused on</p>
                 <p className="text-cream font-display text-lg">AI & Data</p>
               </div>
             </div>

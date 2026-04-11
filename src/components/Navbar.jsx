@@ -28,12 +28,12 @@ export default function Navbar() {
     <nav
       ref={navRef}
       className={`fixed top-0 left-0 right-0 z-50 px-8 md:px-16 py-6 flex items-center justify-between transition-all duration-500 ${
-        scrolled ? 'bg-surface/80 backdrop-blur-sm border-b border-accent/10' : ''
+        scrolled ? 'bg-surface/70 backdrop-blur-md border-b border-accent/30' : ''
       }`}
     >
       <a
         href="#"
-        className="font-display text-xl font-light tracking-wider text-ink hover:text-accent transition-colors"
+        className="font-display text-xl font-light tracking-wider text-cream hover:text-accent transition-colors"
       >
         PM
       </a>
