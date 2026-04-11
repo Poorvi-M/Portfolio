@@ -34,7 +34,7 @@ export default function Skills() {
       <div className="max-w-6xl mx-auto">
         <div className="mb-16">
           <span className="counter-label block mb-3">Toolkit</span>
-          <h2 className="font-display text-5xl md:text-6xl font-light text-ink">
+          <h2 className="font-display text-5xl md:text-6xl font-light text-accent italic">
             Skills
           </h2>
         </div>
