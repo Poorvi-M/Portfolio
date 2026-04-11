@@ -83,23 +83,19 @@ export default function About() {
 
         {/* Right: Decorative element */}
         <div className="relative hidden md:block" data-reveal>
-          <div className="aspect-[4/5] border border-ink/10 relative overflow-hidden">
-            {/* Geometric art fill */}
-            <div className="absolute inset-0 bg-surface" />
-            <div className="absolute bottom-0 left-0 right-0 h-1/2 bg-ink/[0.03]" />
-            <div className="absolute top-1/3 left-1/3 w-32 h-32 border border-accent/30 rotate-45" />
-            <div className="absolute top-1/3 left-1/3 w-32 h-32 border border-accent/15 rotate-12 translate-x-4 translate-y-4" />
-            <div className="absolute bottom-8 left-8 right-8">
-              <div className="counter-label mb-2 text-accent">Focus Areas</div>
-              {['Machine Learning', 'Financial AI', 'Healthcare AI', 'Data Engineering'].map((area) => (
-                <div key={area} className="border-t border-ink/10 py-3 font-display text-xl font-light text-ink">
-                  {area}
-                </div>
-              ))}
+          <div className="aspect-[4/5] border border-accent/30 relative overflow-hidden bg-surface/50">
+            {/* Sleek geometric design */}
+            <div className="absolute inset-0 bg-gradient-to-br from-accent/10 to-transparent" />
+            <div className="absolute top-0 right-0 w-32 h-32 border border-accent/20 rounded-full -translate-y-1/2 translate-x-1/2" />
+            <div className="absolute bottom-0 left-0 w-24 h-24 border border-accent/20 -translate-y-1/2 -translate-x-1/2" />
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="text-center space-y-4">
+                <div className="text-accent text-4xl font-display font-light">↗</div>
+                <p className="text-ink/60 text-sm font-body">Focused on</p>
+                <p className="text-ink font-display text-lg">AI & Data</p>
+              </div>
             </div>
           </div>
-          {/* Offset border */}
-          <div className="absolute -bottom-4 -right-4 w-full h-full border border-accent/20 -z-10" />
         </div>
 
       </div>

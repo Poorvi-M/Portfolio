@@ -63,7 +63,7 @@ export default function Hero() {
       <div className="absolute top-32 right-16 hidden lg:flex flex-col items-end gap-2 opacity-40">
         <span className="counter-label">ML Engineer</span>
         <span className="counter-label">Data Scientist</span>
-        <span className="counter-label">Chennai, IN</span>
+        <span className="counter-label">Mysore, India</span>
       </div>
 
       {/* Thin horizontal rule */}
