@@ -73,9 +73,9 @@ export default function Skills() {
               'Python', 'Machine Learning', 'Data Engineering', 'Deep Learning',
               'Streamlit', 'Databricks', 'scikit-learn', 'LLM Auditing',
             ].map((item, i) => (
-              <span key={i} className="counter-label text-muted/60 flex-shrink-0">
+              <span key={i} className="counter-label text-cream/60 flex-shrink-0">
                 {item}
-                <span className="ml-12 text-accent/40">✦</span>
+                <span className="ml-12 text-accent/80">✦</span>
               </span>
             ))}
           </div>

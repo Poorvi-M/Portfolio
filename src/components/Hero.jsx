@@ -92,7 +92,7 @@ export default function Hero() {
         </div>
 
         <div ref={subtitleRef} className="mt-10 flex flex-col md:flex-row md:items-end gap-6 md:gap-16">
-          <p className="text-muted font-body font-light text-lg max-w-md leading-relaxed">
+          <p className="text-cream font-body font-light text-lg max-w-md leading-relaxed">
             ML engineer and data scientist crafting production-grade AI systems —
             from healthcare models to financial governance pipelines.
           </p>
@@ -100,7 +100,7 @@ export default function Hero() {
           <div className="flex gap-6">
             <a
               href="#work"
-              className="font-body text-sm font-medium border-b border-ink pb-1 hover:border-accent hover:text-accent transition-all duration-300"
+              className="font-body text-sm font-medium border-b border-cream pb-1 hover:border-accent hover:text-accent transition-all duration-300"
             >
               View Work
             </a>
@@ -108,7 +108,7 @@ export default function Hero() {
               href="https://github.com/Poorvi-M"
               target="_blank"
               rel="noreferrer"
-              className="font-body text-sm font-medium text-muted border-b border-muted/40 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
+              className="font-body text-sm font-medium text-cream border-b border-cream/40 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
             >
               GitHub ↗
             </a>
