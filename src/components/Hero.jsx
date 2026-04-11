@@ -96,20 +96,7 @@ export default function Hero() {
       </div>
 
       {/* Bottom stats row */}
-      <div className="absolute bottom-12 left-8 md:left-16 right-8 md:right-16 flex items-end justify-between">
-        <div className="flex gap-12">
-          {[
-            { num: '5+', label: 'Projects' },
-            { num: '3+', label: 'Domains' },
-            { num: '2024', label: 'Active' },
-          ].map(({ num, label }) => (
-            <div key={label}>
-              <div className="font-display text-2xl font-light text-ink">{num}</div>
-              <div className="counter-label mt-1">{label}</div>
-            </div>
-          ))}
-        </div>
-
+      <div className="absolute bottom-12 left-8 md:left-16 right-8 md:right-16 flex items-end justify-end">
         <div ref={scrollRef} className="flex flex-col items-center gap-2 opacity-50">
           <div className="counter-label">Scroll</div>
           <div className="w-px h-8 bg-ink/30" />
