@@ -54,6 +54,17 @@ export const projects = [
     category: 'AI / Security',
     year: '2024',
   },
+  {
+    id: '06',
+    title: 'Portfolio Website',
+    tagline: 'Professional Portfolio & Showcase',
+    description:
+      'A modern, sleek portfolio website built with React and Vite. Features a dark-themed Sentinel AI inspired design with smooth animations powered by GSAP and ScrollTrigger. Showcases ML engineering expertise, projects, and skills with an interactive, responsive user interface.',
+    tags: ['React', 'Vite', 'TailwindCSS', 'GSAP'],
+    link: 'https://github.com/Poorvi-M/Portfolio',
+    category: 'Web Development',
+    year: '2024',
+  },
 ]
 
 export const skills = [
