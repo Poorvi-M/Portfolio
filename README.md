@@ -42,7 +42,7 @@ src/
 
 The portfolio is deployed on Vercel and automatically updates on every push to the main branch.
 
-**Live Site**: [View Portfolio](https://poorvi-portfolio.vercel.app)
+**Live Site**: [View Portfolio](https://portfolio-poorvi-ms-projects.vercel.app/)
 
 
 ## Links
