@@ -59,36 +59,15 @@ export default function Hero() {
       className="relative min-h-screen flex flex-col justify-center px-8 md:px-16 lg:px-24 pt-24 pb-16 overflow-hidden"
       id="home"
     >
-      {/* Decorative top-right element */}
-      <div className="absolute top-32 right-16 hidden lg:flex flex-col items-end gap-2 opacity-40">
-        <span className="counter-label">ML Engineer</span>
-        <span className="counter-label">Data Scientist</span>
-        <span className="counter-label">Mysore, India</span>
-      </div>
-
-      {/* Thin horizontal rule */}
-      <div
-        ref={decorRef}
-        className="absolute top-1/2 left-0 right-0 h-px bg-ink/8 -translate-y-32 hidden lg:block"
-      />
-
       {/* Main heading */}
       <div className="relative z-10 max-w-6xl">
-        <div className="overflow-hidden mb-1">
+        <div className="overflow-hidden">
           <h1
             ref={line1Ref}
-            className="font-display font-light text-[clamp(3.5rem,10vw,9rem)] leading-[0.92] text-ink"
+            className="font-display font-light italic text-[clamp(3.5rem,10vw,9rem)] leading-[0.92] text-accent"
           >
             Poorvi M.
           </h1>
-        </div>
-        <div className="overflow-hidden">
-          <h2
-            ref={line2Ref}
-            className="font-display font-light italic text-[clamp(2rem,6vw,5.5rem)] leading-tight text-accent"
-          >
-            Building Intelligence
-          </h2>
         </div>
 
         <div ref={subtitleRef} className="mt-10 flex flex-col md:flex-row md:items-end gap-6 md:gap-16">
