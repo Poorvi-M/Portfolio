@@ -49,14 +49,11 @@ export default function Contact() {
               Reach out — let's talk.
             </p>
             <a
-              href="mailto:poorvi@example.com"
+              href="mailto:poorvi08mitra@gmail.com"
               className="font-display text-2xl font-light text-cream hover:text-accent transition-colors duration-300 border-b border-cream/20 pb-1"
             >
-              poorvi@example.com
+              poorvi08mitra@gmail.com
             </a>
-            <p className="counter-label mt-3 text-cream/30">
-              Replace with your real email above
-            </p>
           </div>
 
           <div className="flex flex-col gap-5" data-reveal>

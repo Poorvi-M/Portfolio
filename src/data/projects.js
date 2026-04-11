@@ -57,7 +57,7 @@ export const projects = [
 ]
 
 export const skills = [
-  { category: 'Languages', items: ['Python', 'TypeScript', 'SQL', 'R'] },
+  { category: 'Languages', items: ['Python', 'TypeScript', 'SQL'] },
   { category: 'ML / AI', items: ['scikit-learn', 'XGBoost', 'TensorFlow', 'LLM Auditing'] },
   { category: 'Data', items: ['Pandas', 'NumPy', 'Databricks', 'Spark'] },
   { category: 'Tools', items: ['Streamlit', 'Jupyter', 'Git', 'VS Code'] },
