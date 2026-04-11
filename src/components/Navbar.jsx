@@ -27,14 +27,15 @@ export default function Navbar() {
   return (
     <nav
       ref={navRef}
-      className={`fixed top-0 left-0 right-0 z-50 px-8 md:px-16 py-6 flex items-center justify-between transition-all duration-500 bg-surface/80 backdrop-blur-md border-b border-accent/40`}
+      className={`fixed top-0 left-0 right-0 z-50 px-8 md:px-16 py-6 flex items-center justify-between transition-all duration-500 bg-gradient-to-r from-purple-950 to-purple-900 backdrop-blur-md border-b border-purple-500/60`}
       style={{
-        boxShadow: '0 0 20px rgba(183, 148, 246, 0.15)',
+        background: 'linear-gradient(90deg, #1a0f35 0%, #2d1b4e 100%)',
+        boxShadow: '0 0 30px rgba(183, 148, 246, 0.25), 0 0 60px rgba(168, 85, 247, 0.15)',
       }}
     >
       <a
         href="#"
-        className="font-display text-xl font-light tracking-wider text-cream hover:text-accent transition-colors"
+        className="font-display text-xl font-light tracking-wider text-white hover:text-purple-300 transition-colors"
       >
         PM
       </a>
@@ -44,7 +45,7 @@ export default function Navbar() {
           <a
             key={label}
             href={href}
-            className="counter-label hover:text-accent transition-colors duration-300"
+            className="text-sm uppercase tracking-wider text-purple-200 hover:text-purple-400 transition-colors duration-300 font-mono"
           >
             {label}
           </a>
@@ -55,7 +56,7 @@ export default function Navbar() {
         href="https://www.linkedin.com/in/poorvi-m-665118335/"
         target="_blank"
         rel="noreferrer"
-        className="counter-label border border-ink/20 px-4 py-2 hover:border-accent hover:text-accent transition-all duration-300"
+        className="text-sm uppercase tracking-wider border border-purple-500/50 px-4 py-2 text-purple-200 hover:border-purple-400 hover:text-purple-400 transition-all duration-300 font-mono rounded"
       >
         LinkedIn ↗
       </a>
