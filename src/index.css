@@ -15,16 +15,16 @@
   }
 
   body {
-    background-color: #0F1419;
-    color: #F5F5F5;
+    background-color: #0D1B2A;
+    color: #FFFFFF;
     font-family: 'DM Sans', sans-serif;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
   }
 
   ::selection {
-    background: #FFD700;
-    color: #0F1419;
+    background: #3B82F6;
+    color: #FFFFFF;
   }
 
   ::-webkit-scrollbar {
@@ -32,11 +32,11 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #0F1419;
+    background: #0D1B2A;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #FFD700;
+    background: #3B82F6;
     border-radius: 2px;
   }
 }
@@ -51,7 +51,7 @@
 .cursor {
   width: 10px;
   height: 10px;
-  background: #FFD700;
+  background: #3B82F6;
   border-radius: 50%;
   position: fixed;
   top: 0;
@@ -66,7 +66,7 @@
 .cursor-follower {
   width: 36px;
   height: 36px;
-  border: 1px solid #FFD700;
+  border: 1px solid #3B82F6;
   border-radius: 50%;
   position: fixed;
   top: 0;
@@ -80,7 +80,7 @@
 
 .cursor-follower.hovered {
   transform: translate(-50%, -50%) scale(2);
-  background: rgba(255, 215, 0, 0.15);
+  background: rgba(59, 130, 246, 0.15);
 }
 
 /* Clip path reveal */

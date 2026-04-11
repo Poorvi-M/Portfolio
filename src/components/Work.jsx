@@ -30,7 +30,7 @@ export default function Work() {
     <section id="work" className="px-8 md:px-16 lg:px-24 py-32">
       <div className="max-w-6xl mx-auto">
         {/* Section header */}
-        <div ref={headingRef} className="flex items-end justify-between mb-16 border-b border-ink/10 pb-8">
+        <div ref={headingRef} className="flex items-end justify-between mb-16 border-b border-cream/10 pb-8">
           <div>
             <span className="counter-label block mb-3">Selected Work</span>
             <h2 className="font-display text-5xl md:text-6xl font-light text-ink">
@@ -41,7 +41,7 @@ export default function Work() {
             href="https://github.com/Poorvi-M"
             target="_blank"
             rel="noreferrer"
-            className="counter-label border border-ink/20 px-4 py-2 hover:border-accent hover:text-accent transition-all duration-300 hidden md:block"
+            className="counter-label border border-cream/20 px-4 py-2 hover:border-accent hover:text-accent transition-all duration-300 hidden md:block"
           >
             All Repos ↗
           </a>

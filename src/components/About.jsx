@@ -31,21 +31,21 @@ export default function About() {
   }, [])
 
   return (
-    <section id="about" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-32 bg-surface/40">
+    <section id="about" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-32 bg-surface/20">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
 
         {/* Left: Text */}
         <div>
           <span className="counter-label block mb-4" data-reveal>About Me</span>
           <h2
-            className="font-display text-5xl md:text-6xl font-light text-ink mb-8 leading-tight"
+            className="font-display text-5xl md:text-6xl font-light text-cream mb-8 leading-tight"
             data-reveal
           >
             Turning data into
             <em className="italic text-accent"> decisions.</em>
           </h2>
 
-          <div className="space-y-5 text-muted font-body font-light leading-relaxed" data-reveal>
+          <div className="space-y-5 text-cream/70 font-body font-light leading-relaxed" data-reveal>
             <p>
               I'm Poorvi, an ML engineer and data scientist with a deep passion for building
               systems that go beyond prediction — they govern, explain, and improve themselves.
@@ -66,7 +66,7 @@ export default function About() {
               href="https://github.com/Poorvi-M"
               target="_blank"
               rel="noreferrer"
-              className="font-body text-sm font-medium border-b border-ink/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
+              className="font-body text-sm font-medium border-b border-cream/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
             >
               GitHub ↗
             </a>
@@ -74,7 +74,7 @@ export default function About() {
               href="https://www.linkedin.com/in/poorvi-m-665118335/"
               target="_blank"
               rel="noreferrer"
-              className="font-body text-sm font-medium border-b border-ink/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
+              className="font-body text-sm font-medium border-b border-cream/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
             >
               LinkedIn ↗
             </a>
@@ -91,8 +91,8 @@ export default function About() {
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="text-center space-y-4">
                 <div className="text-accent text-4xl font-display font-light">↗</div>
-                <p className="text-ink/60 text-sm font-body">Focused on</p>
-                <p className="text-ink font-display text-lg">AI & Data</p>
+                <p className="text-cream/60 text-sm font-body">Focused on</p>
+                <p className="text-cream font-display text-lg">AI & Data</p>
               </div>
             </div>
           </div>

@@ -29,9 +29,9 @@ export default function Contact() {
   }, [])
 
   return (
-    <section id="contact" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-40 bg-surface text-cream">
+    <section id="contact" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-40 bg-surface/40 text-cream">
       <div className="max-w-6xl mx-auto">
-        <span className="counter-label block mb-4 text-accent/60" data-reveal>Get In Touch</span>
+        <span className="counter-label block mb-4 text-accent/80" data-reveal>Get In Touch</span>
 
         <h2
           className="font-display text-[clamp(3rem,9vw,8rem)] font-light leading-[0.92] mb-12"

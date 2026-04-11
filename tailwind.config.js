@@ -12,11 +12,11 @@ export default {
         mono: ['"JetBrains Mono"', 'monospace'],
       },
       colors: {
-        cream: '#E0E0E0',
-        ink: '#F5F5F5',
-        accent: '#FFD700',
-        muted: '#B0B0B0',
-        surface: '#1A1A2E',
+        cream: '#FFFFFF',
+        ink: '#FFFFFF',
+        accent: '#3B82F6',
+        muted: '#D1D5DB',
+        surface: '#1E3A5F',
       },
       letterSpacing: {
         widest2: '0.3em',

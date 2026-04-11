@@ -28,7 +28,7 @@ export default function Navbar() {
     <nav
       ref={navRef}
       className={`fixed top-0 left-0 right-0 z-50 px-8 md:px-16 py-6 flex items-center justify-between transition-all duration-500 ${
-        scrolled ? 'bg-cream/90 backdrop-blur-sm border-b border-ink/5' : ''
+        scrolled ? 'bg-surface/80 backdrop-blur-sm border-b border-accent/10' : ''
       }`}
     >
       <a

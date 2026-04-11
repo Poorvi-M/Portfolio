@@ -27,7 +27,7 @@ export default function ProjectCard({ project, index }) {
   return (
     <div
       ref={cardRef}
-      className="group border-t border-ink/10 py-10 grid grid-cols-12 gap-6 hover:bg-surface/60 transition-colors duration-500 px-2 -mx-2"
+      className="group border-t border-cream/10 py-10 grid grid-cols-12 gap-6 hover:bg-surface/30 transition-colors duration-500 px-2 -mx-2"
     >
       {/* Index */}
       <div className="col-span-1 hidden md:flex items-start pt-1">
@@ -40,11 +40,11 @@ export default function ProjectCard({ project, index }) {
           <span className="counter-label text-accent">{project.category}</span>
           <span className="counter-label">{project.year}</span>
         </div>
-        <h3 className="font-display text-4xl md:text-5xl font-light text-ink group-hover:text-accent transition-colors duration-300 mb-2">
+        <h3 className="font-display text-4xl md:text-5xl font-light text-cream group-hover:text-accent transition-colors duration-300 mb-2">
           {project.title}
         </h3>
-        <p className="font-display italic text-xl text-muted mb-4">{project.tagline}</p>
-        <p className="font-body text-muted font-light leading-relaxed text-sm max-w-xl">
+        <p className="font-display italic text-xl text-cream/70 mb-4">{project.tagline}</p>
+        <p className="font-body text-cream/60 font-light leading-relaxed text-sm max-w-xl">
           {project.description}
         </p>
       </div>
@@ -55,7 +55,7 @@ export default function ProjectCard({ project, index }) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="counter-label border border-ink/15 px-3 py-1 text-ink/60"
+              className="counter-label border border-cream/15 px-3 py-1 text-cream/60"
             >
               {tag}
             </span>
@@ -66,7 +66,7 @@ export default function ProjectCard({ project, index }) {
           href={project.link}
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 font-body text-sm font-medium border-b border-ink/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
+          className="inline-flex items-center gap-2 font-body text-sm font-medium border-b border-cream/30 pb-1 hover:border-accent hover:text-accent transition-all duration-300"
           data-hover
         >
           View on GitHub
