@@ -5,8 +5,6 @@ A modern, visually stunning portfolio website showcasing ML engineering expertis
 ## Design
 
 The portfolio features a Sentinel AI-inspired dark theme with:
-- Deep purple background (`#0f0a1f`, `#1a0f35`)
-- Bright accent purple (`#B794F6`) for highlights and glowing effects
 - Smooth scroll animations with GSAP ScrollTrigger
 - Responsive design across all devices
 - Accessible navigation and semantic HTML
@@ -44,34 +42,7 @@ src/
 
 The portfolio is deployed on Vercel and automatically updates on every push to the main branch.
 
-**Live Site**: [View Portfolio](https://poorvi-portfolio.vercel.app)
-
-### Deploy Your Own
-1. Fork/clone this repository
-2. Push to GitHub
-3. Connect your repo to Vercel at [vercel.com](https://vercel.com)
-4. Vercel will automatically build and deploy
-
-## Sections
-
-- **Navbar**: Fixed navigation with Home, About, Work, and Skills links
-- **Hero**: Main heading with scroll indicator
-- **About**: Professional background and expertise
-- **Work**: Showcase of recent projects with GitHub links
-- **Skills**: Technical skills organized by category
-- **Contact**: Email and social media links
-
-## Available Scripts
-
-- `npm run dev` - Start Vite development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
-
-## Links
-
-- **GitHub**: [github.com/Poorvi-M/Portfolio](https://github.com/Poorvi-M/Portfolio)
-- **Email**: poorvi08mitra@gmail.com
-- **Location**: Mysore, India
+**Live Site**: [View Portfolio](https://poorvi-m-portfolio.vercel.app/)
 
 ## License
 
