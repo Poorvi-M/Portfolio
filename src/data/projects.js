@@ -8,7 +8,7 @@ export const projects = [
     tags: ['Databricks', 'LLM Auditing', 'Financial AI', 'Python'],
     link: 'https://github.com/Poorvi-M/ModelCompass',
     category: 'AI / Data Engineering',
-    year: '2024',
+    year: '',
   },
   {
     id: '02',
@@ -19,7 +19,7 @@ export const projects = [
     tags: ['Python', 'scikit-learn', 'XGBoost', 'Streamlit'],
     link: 'https://github.com/Poorvi-M/Sleep-Health-Classifier',
     category: 'Machine Learning',
-    year: '2024',
+    year: '',
   },
   {
     id: '03',
@@ -30,7 +30,7 @@ export const projects = [
     tags: ['Python', 'Pandas', 'Jupyter', 'Regression'],
     link: 'https://github.com/Poorvi-M/Exam-Score-Predictor',
     category: 'Machine Learning',
-    year: '2024',
+    year: '',
   },
   {
     id: '04',
@@ -41,7 +41,7 @@ export const projects = [
     tags: ['Deep Learning', 'Medical AI', 'Python', 'Jupyter'],
     link: 'https://github.com/Poorvi-M/AlveloaAI',
     category: 'Healthcare AI',
-    year: '2024',
+    year: '',
   },
   {
     id: '05',
@@ -52,7 +52,7 @@ export const projects = [
     tags: ['TypeScript', 'AI Security', 'Node.js'],
     link: 'https://github.com/Poorvi-M/Sentinel-AI',
     category: 'AI / Security',
-    year: '2024',
+    year: '',
   },
   {
     id: '06',
@@ -63,7 +63,7 @@ export const projects = [
     tags: ['React', 'Vite', 'TailwindCSS', 'GSAP'],
     link: 'https://github.com/Poorvi-M/Portfolio',
     category: 'Web Development',
-    year: '2024',
+    year: '',
   },
 ]
 
