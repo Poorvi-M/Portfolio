@@ -44,7 +44,3 @@ The portfolio is deployed on Vercel and automatically updates on every push to t
 
 **Live Site**: [View Portfolio](https://poorvi-m-portfolio.vercel.app/)
 
-## License
-
-This project is open source and available under the MIT License.
-
