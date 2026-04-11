@@ -29,12 +29,12 @@ export default function Contact() {
   }, [])
 
   return (
-    <section id="contact" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-40 bg-surface/40 text-cream">
+    <section id="contact" ref={sectionRef} className="px-8 md:px-16 lg:px-24 py-40 bg-gradient-to-b from-surface/60 to-surface/30 text-cream">
       <div className="max-w-6xl mx-auto">
-        <span className="counter-label block mb-4 text-accent/80" data-reveal>Get In Touch</span>
+        <span className="counter-label block mb-4 text-accent" data-reveal>Get In Touch</span>
 
         <h2
-          className="font-display text-[clamp(3rem,9vw,8rem)] font-light leading-[0.92] mb-12"
+          className="font-display text-[clamp(3rem,9vw,8rem)] font-light leading-[0.92] mb-12 text-cream"
           data-reveal
         >
           Let's build
@@ -42,15 +42,15 @@ export default function Contact() {
           <em className="italic text-accent">something great.</em>
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-16 border-t border-cream/10 pt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-16 border-t border-accent/20 pt-12">
           <div data-reveal>
-            <p className="font-body font-light text-cream/60 leading-relaxed mb-8 max-w-sm">
+            <p className="font-body font-light text-cream/80 leading-relaxed mb-8 max-w-sm">
               I'm open to collaborations, research opportunities, and exciting ML engineering roles.
               Reach out — let's talk.
             </p>
             <a
               href="mailto:poorvi08mitra@gmail.com"
-              className="font-display text-2xl font-light text-cream hover:text-accent transition-colors duration-300 border-b border-cream/20 pb-1"
+              className="font-display text-2xl font-light text-cream hover:text-accent transition-colors duration-300 border-b border-accent/40 pb-1"
             >
               poorvi08mitra@gmail.com
             </a>
@@ -66,14 +66,14 @@ export default function Contact() {
                 href={url}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center justify-between border border-cream/10 px-6 py-5 hover:border-accent/50 hover:bg-cream/5 transition-all duration-300 group"
+                className="flex items-center justify-between border border-accent/20 px-6 py-5 hover:border-accent/80 hover:bg-accent/10 transition-all duration-300 group rounded"
                 data-hover
               >
                 <div>
-                  <div className="counter-label text-cream/40 mb-1">{label}</div>
+                  <div className="counter-label text-accent/70 mb-1">{label}</div>
                   <div className="font-body text-cream text-sm">{handle}</div>
                 </div>
-                <span className="text-cream/30 group-hover:text-accent group-hover:translate-x-1 transition-all duration-300">
+                <span className="text-accent/60 group-hover:text-accent group-hover:translate-x-1 transition-all duration-300">
                   ↗
                 </span>
               </a>
@@ -83,9 +83,9 @@ export default function Contact() {
       </div>
 
       {/* Footer */}
-      <div className="max-w-6xl mx-auto mt-24 pt-8 border-t border-cream/10 flex items-center justify-between">
-        <span className="font-display text-lg font-light text-cream/40">Poorvi M.</span>
-        <span className="counter-label text-cream/20">© 2025 — All rights reserved</span>
+      <div className="max-w-6xl mx-auto mt-24 pt-8 border-t border-accent/20 flex items-center justify-between">
+        <span className="font-display text-lg font-light text-cream/70">Poorvi M.</span>
+        <span className="counter-label text-accent/50">© 2025 — All rights reserved</span>
       </div>
     </section>
   )
