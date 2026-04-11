@@ -1,0 +1,64 @@
+export const projects = [
+  {
+    id: '01',
+    title: 'ModelCompass',
+    tagline: 'Financial Governance Pipeline',
+    description:
+      'A production-ready financial governance pipeline built on the Databricks Lakehouse. Addresses the dual-risk of modern banking — model decay from economic drift and AI hallucination in customer communications. A living system that monitors its own accuracy, triggers automated retraining when the economy shifts, and audits LLM-generated loan explanations for regulatory compliance.',
+    tags: ['Databricks', 'LLM Auditing', 'Financial AI', 'Python'],
+    link: 'https://github.com/Poorvi-M/ModelCompass',
+    category: 'AI / Data Engineering',
+    year: '2024',
+  },
+  {
+    id: '02',
+    title: 'Sleep Health Classifier',
+    tagline: 'ML-Powered Health Prediction',
+    description:
+      'A machine learning web application that predicts sleep health status using lifestyle, physiological, and behavioral inputs. Features a complete ML pipeline from preprocessing to deployment — covering feature engineering, model training, and a live Streamlit UI for real-time predictions.',
+    tags: ['Python', 'scikit-learn', 'XGBoost', 'Streamlit'],
+    link: 'https://github.com/Poorvi-M/Sleep-Health-Classifier',
+    category: 'Machine Learning',
+    year: '2024',
+  },
+  {
+    id: '03',
+    title: 'Exam Score Predictor',
+    tagline: 'Student Performance Analytics',
+    description:
+      'An end-to-end machine learning project analyzing student performance data to predict exam outcomes. Built with a full preprocessing pipeline, exploratory data analysis, and a trained regression model with rich visualizations of feature correlations.',
+    tags: ['Python', 'Pandas', 'Jupyter', 'Regression'],
+    link: 'https://github.com/Poorvi-M/Exam-Score-Predictor',
+    category: 'Machine Learning',
+    year: '2024',
+  },
+  {
+    id: '04',
+    title: 'AlveloaAI',
+    tagline: 'Pulmonary Health Intelligence',
+    description:
+      'A collaborative AI project focused on pulmonary health analysis. Leverages deep learning techniques on medical imaging data to support diagnosis and health monitoring for alveolar conditions.',
+    tags: ['Deep Learning', 'Medical AI', 'Python', 'Jupyter'],
+    link: 'https://github.com/Poorvi-M/AlveloaAI',
+    category: 'Healthcare AI',
+    year: '2024',
+  },
+  {
+    id: '05',
+    title: 'Sentinel AI',
+    tagline: 'Intelligent Security System',
+    description:
+      'A collaborative TypeScript-based AI security project. Sentinel AI is designed as an intelligent monitoring and detection system, combining modern frontend tooling with AI-driven logic for threat awareness.',
+    tags: ['TypeScript', 'AI Security', 'Node.js'],
+    link: 'https://github.com/Poorvi-M/Sentinel-AI',
+    category: 'AI / Security',
+    year: '2024',
+  },
+]
+
+export const skills = [
+  { category: 'Languages', items: ['Python', 'TypeScript', 'SQL', 'R'] },
+  { category: 'ML / AI', items: ['scikit-learn', 'XGBoost', 'TensorFlow', 'LLM Auditing'] },
+  { category: 'Data', items: ['Pandas', 'NumPy', 'Databricks', 'Spark'] },
+  { category: 'Tools', items: ['Streamlit', 'Jupyter', 'Git', 'VS Code'] },
+]
