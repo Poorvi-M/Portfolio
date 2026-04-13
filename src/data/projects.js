@@ -1,16 +1,5 @@
 export const projects = [
   {
-    id: '01',
-    title: 'ModelCompass',
-    tagline: 'Financial Governance Pipeline',
-    description:
-      'A production-ready financial governance pipeline built on the Databricks Lakehouse. Addresses the dual-risk of modern banking — model decay from economic drift and AI hallucination in customer communications. A living system that monitors its own accuracy, triggers automated retraining when the economy shifts, and audits LLM-generated loan explanations for regulatory compliance.',
-    tags: ['Databricks', 'LLM Auditing', 'Financial AI', 'Python'],
-    link: 'https://github.com/Poorvi-M/ModelCompass',
-    category: 'AI / Data Engineering',
-    year: '',
-  },
-  {
     id: '02',
     title: 'Sleep Health Classifier',
     tagline: 'ML-Powered Health Prediction',
