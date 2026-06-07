@@ -57,12 +57,12 @@ export const projects = [
   {
     id: '07',
     title: 'ParkinSense-AI',
-    tagline: 'AI Parking Occupancy Detection',
+    tagline: 'FastAPI Backend for Parkinson’s Monitoring',
     description:
-      'An AI-driven parking intelligence project that detects parking availability and occupancy using computer vision. Built to help optimize parking management with real-time insights and automated detection.',
-    tags: ['Computer Vision', 'AI', 'Python', 'Deep Learning'],
+      'A FastAPI-based backend system for monitoring and managing Parkinson’s disease patient data through secure audio uploads and clinical tracking modules. Includes JWT authentication, diagnosis tracking, progression monitoring, severity assessment, treatment management, and report generation, with architecture designed for future ML integration.',
+    tags: ['FastAPI', 'Python', 'Backend', 'Healthcare'],
     link: 'https://github.com/Poorvi-M/ParkinSense-AI',
-    category: 'Computer Vision',
+    category: 'Backend Development',
     year: '',
   },
 ]
