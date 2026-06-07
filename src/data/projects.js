@@ -54,6 +54,17 @@ export const projects = [
     category: 'Web Development',
     year: '',
   },
+  {
+    id: '07',
+    title: 'ParkinSense-AI',
+    tagline: 'AI Parking Occupancy Detection',
+    description:
+      'An AI-driven parking intelligence project that detects parking availability and occupancy using computer vision. Built to help optimize parking management with real-time insights and automated detection.',
+    tags: ['Computer Vision', 'AI', 'Python', 'Deep Learning'],
+    link: 'https://github.com/Poorvi-M/ParkinSense-AI',
+    category: 'Computer Vision',
+    year: '',
+  },
 ]
 
 export const skills = [
