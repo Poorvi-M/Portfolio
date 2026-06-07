@@ -57,12 +57,12 @@ export const projects = [
   {
     id: '07',
     title: 'ParkinSense-AI',
-    tagline: 'FastAPI Backend for Parkinson’s Monitoring',
+    tagline: 'Voice-based Parkinson’s Detection & Clinical Support',
     description:
-      'A FastAPI-based backend system for monitoring and managing Parkinson’s disease patient data through secure audio uploads and clinical tracking modules. Includes JWT authentication, diagnosis tracking, progression monitoring, severity assessment, treatment management, and report generation, with architecture designed for future ML integration.',
-    tags: ['FastAPI', 'Python', 'Backend', 'Healthcare'],
+      'Built a clinical decision support system for early Parkinson’s disease detection using deep learning on voice recordings. Fine-tuned a ResNet18 CNN on mel spectrograms from the Italian Parkinson’s Voice and Speech dataset (65 subjects, 495 recordings), achieving 83% accuracy and 85% PD recall. The pipeline converts raw .wav audio into spectrograms for transfer learning from ImageNet to acoustic disease patterns, with Grad-CAM visualizations highlighting low-frequency vocal tremor regions. Includes severity scoring, longitudinal progression tracking, dietary recommendations, and downloadable patient reports for clinical deployment.',
+    tags: ['Python', 'Deep Learning', 'Healthcare AI', 'Audio Analysis'],
     link: 'https://github.com/Poorvi-M/ParkinSense-AI',
-    category: 'Backend Development',
+    category: 'Healthcare AI',
     year: '',
   },
 ]
