@@ -65,6 +65,28 @@ export const projects = [
     category: 'Healthcare AI',
     year: '',
   },
+  {
+    id: '08',
+    title: 'StressTheBot',
+    tagline: 'Clinical AI Safety Stress Testing',
+    description:
+      'A research-oriented platform for evaluating how large language models respond to synthetic clinical scenarios. Compares model responses against sourced clinical safety rules, highlights potential risks, and supports human review of evaluation findings.',
+    tags: ['Python', 'FastAPI', 'React', 'LLM Safety'],
+    link: 'https://github.com/Poorvi-M/StressTheBot',
+    category: 'Healthcare AI',
+    year: '',
+  },
+  {
+    id: '09',
+    title: 'VisionQuest',
+    tagline: 'Retinal Vessel Segmentation',
+    description:
+      'A retinal fundus image segmentation project comparing classical image processing with a U-Net model. Includes an interface for uploading images, comparing vessel masks, and evaluating results against DRIVE dataset annotations.',
+    tags: ['Python', 'PyTorch', 'U-Net', 'OpenCV'],
+    link: 'https://github.com/Poorvi-M/VisionQuests',
+    category: 'Computer Vision',
+    year: '',
+  },
 ]
 
 export const skills = [
