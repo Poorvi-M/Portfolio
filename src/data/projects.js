@@ -34,23 +34,23 @@ export const projects = [
   },
   {
     id: '04',
+    title: 'ParkinSense-AI',
+    tagline: 'Voice-based Parkinson’s Detection & Clinical Support',
+    description:
+      'A voice-based Parkinson’s detection and clinical support system using a ResNet18 model trained on mel spectrograms. Includes severity scoring, progression tracking, and Grad-CAM visualizations.',
+    tags: ['Python', 'Deep Learning', 'Healthcare AI', 'Audio Analysis'],
+    link: 'https://github.com/Poorvi-M/ParkinSense-AI',
+    category: 'Healthcare AI',
+    year: '',
+  },
+  {
+    id: '05',
     title: 'Sleep Health Classifier',
     tagline: 'ML-Powered Health Prediction',
     description:
       'A machine learning web application that predicts sleep health status using lifestyle, physiological, and behavioral inputs. Features a complete ML pipeline from preprocessing to deployment — covering feature engineering, model training, and a live Streamlit UI for real-time predictions.',
     tags: ['Python', 'scikit-learn', 'XGBoost', 'Streamlit'],
     link: 'https://github.com/Poorvi-M/Sleep-Health-Classifier',
-    category: 'Machine Learning',
-    year: '',
-  },
-  {
-    id: '05',
-    title: 'Exam Score Predictor',
-    tagline: 'Student Performance Analytics',
-    description:
-      'An end-to-end machine learning project analyzing student performance data to predict exam outcomes. Built with a full preprocessing pipeline, exploratory data analysis, and a trained regression model with rich visualizations of feature correlations.',
-    tags: ['Python', 'Pandas', 'Jupyter', 'Regression'],
-    link: 'https://github.com/Poorvi-M/Exam-Score-Predictor',
     category: 'Machine Learning',
     year: '',
   },
@@ -74,17 +74,6 @@ export const projects = [
     tags: ['React', 'Vite', 'TailwindCSS', 'GSAP'],
     link: 'https://github.com/Poorvi-M/Portfolio',
     category: 'Web Development',
-    year: '',
-  },
-  {
-    id: '08',
-    title: 'ParkinSense-AI',
-    tagline: 'Voice-based Parkinson’s Detection & Clinical Support',
-    description:
-      'A voice-based Parkinson’s detection and clinical support system using a ResNet18 model trained on mel spectrograms. Includes severity scoring, progression tracking, and Grad-CAM visualizations.',
-    tags: ['Python', 'Deep Learning', 'Healthcare AI', 'Audio Analysis'],
-    link: 'https://github.com/Poorvi-M/ParkinSense-AI',
-    category: 'Healthcare AI',
     year: '',
   },
 ]
