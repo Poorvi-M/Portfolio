@@ -12,7 +12,7 @@ export const projects = [
   },
   {
     id: '02',
-    title: 'VisionQuest',
+    title: 'VisionQuests',
     tagline: 'Retinal Vessel Segmentation',
     description:
       'A retinal fundus image segmentation project comparing classical image processing with a U-Net model. Includes an interface for uploading images, comparing vessel masks, and evaluating results against DRIVE dataset annotations.',
